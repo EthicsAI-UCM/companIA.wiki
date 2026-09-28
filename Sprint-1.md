@@ -34,7 +34,13 @@ Sí, se ha cumplido.
 
 **Elementos Hechos:**
 - Especificación inicial del proyecto y organización del grupo
-- Bajar a la tierra el proyecto para posteriores sprints.
+- La especificación incluye descripción del proyecto, porque es original y proyectos similares
+- Foco y alcance del proyecto
+- Actores principales relacionados con el proyecto
+- Uso de datos e IA en el proyecto, básicamente bajarlo a la tierra
+- Posibles riesgos éticos y problemas
+- Como nos organizaremos y gestionaremos el proyecto internamente
+- Considero que hemos superado lo que se esperaba para este sprint, sobre todo a nivel de detalle, consiguiendo un buen resultado
 
 **Elementos no Hechos (vuelven al Product Backlog):**
 -  Ninguno
