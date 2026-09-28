@@ -30,19 +30,20 @@ Cada elemento se registra como issue en el tablero de GitHub Projects y se asign
 
 **¿Se ha cumplido el Sprint Goal?**  
 
+Sí, se ha cumplido.
+
 **Elementos Hechos:**
-- ...
+- Especificación inicial del proyecto y organización del grupo
+- Bajar a la tierra el proyecto para posteriores sprints.
 
 **Elementos no Hechos (vuelven al Product Backlog):**
--  ... Motivo: ...
+-  Ninguno
 
-**Incremento / entregables:** [enlace]
+**Incremento / entregables:** [[enlace](https://github.com/EthicsAI-UCM/companIA/tree/main/sprint1)]
 
-**Feedback de las partes interesadas:** ...
+**Progreso hacia el Objetivo del Producto:** Realización de la especificación inicial
 
-**Progreso hacia el Objetivo del Producto:** ...
-
-**Cambios en el Product Backlog:** ...
+**Cambios en el Product Backlog:** Todas las tareas previstas para el sprint 1 han sido realizadas, y por ello movidas a Done
 
 ---
 
