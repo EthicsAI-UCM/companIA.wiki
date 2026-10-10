@@ -1,1 +1,25 @@
-a
+# Sprint 2 · [24/09] – [11/10]
+
+## 1. Sprint Planning
+
+### Tema 1 · ¿Por qué es valioso este sprint?
+**Sprint Goal:** concretar CompanIA a partir de lo discutido en el debate para que no nos vuelvan a atacar por los mismos puntos, hacer el sistema más tangible con mock-ups de arquitectura y GUI, y profundizar en sus desafíos éticos: riesgos a gran escala, postura macro, personalización, robustez y explicabilidad.
+
+### Tema 2 · ¿Qué se va a hacer?
+
+Estimación en tallas: XS < S < M < L < XL.
+
+| ID | Elemento del Product Backlog | Estimación |
+|---|---|---|
+| #53 | Mock-ups: arquitectura del sistema y GUI mínima (low-fi / paper prototype) | M |
+| #54 | Especificación y blindaje del proyecto (post-debate) | M |
+| #55 | Análisis de riesgos a gran escala (+100M usuarios): abusos, fallos, actores beneficiados y perjudicados | XL |
+| #57 | Posturas macro sobre IA (aceleracionistas, safetyistas, escépticos) y su efecto en decisiones de diseño | M |
+| #58 | Límites de personalización y neutralidad | M |
+| #59 | Evaluación de robustez: 10 prompts límite o jailbreaks y reacción esperada | M |
+| #61 | Explicabilidad en capas: diagramas para usuarios finales y para auditoría/reguladores | M |
+
+### Tema 3 · ¿Cómo se va a hacer?
+Igual que en el Sprint 1, cada elemento es un issue en el tablero de GitHub Projects con un responsable asignado. Las tareas pasan por *In progress → In review → Done*, y otro miembro del equipo revisa cada una antes de cerrarla. El contenido nuevo va a la carpeta `Sprint2/` del repositorio. Si se actualiza un documento del Sprint 1, la versión nueva se guarda en `Sprint2/` y la anterior se queda en `Sprint1/`. Tenemos en cuenta las críticas del debate y lo que salió en la retrospectiva: empezamos las tareas desde el primer día y avisamos por el grupo cada vez que una cambia de estado.
+
+---
