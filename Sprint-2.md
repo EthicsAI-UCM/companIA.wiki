@@ -23,3 +23,29 @@ Estimación en tallas: XS < S < M < L < XL.
 Igual que en el Sprint 1, cada elemento es un issue en el tablero de GitHub Projects con un responsable asignado. Las tareas pasan por *In progress → In review → Done*, y otro miembro del equipo revisa cada una antes de cerrarla. El contenido nuevo va a la carpeta `Sprint2/` del repositorio. Si se actualiza un documento del Sprint 1, la versión nueva se guarda en `Sprint2/` y la anterior se queda en `Sprint1/`. Tenemos en cuenta las críticas del debate y lo que salió en la retrospectiva: empezamos las tareas desde el primer día y avisamos por el grupo cada vez que una cambia de estado.
 
 ---
+
+
+## 2. Sprint Review
+
+**¿Se ha cumplido el Sprint Goal?**  
+
+Sí, se ha cumplido.
+
+**Elementos Hechos:**
+- Estudio a profundidad sobre los desafíos éticos de la IA
+- Explicabilidad en capas del sistema
+- Análisis de riesgos a gran escala
+- Postura macro sobre la IA
+- Límites de personalización y neutralidad
+- Blindaje y correciones tras el debate
+- Mock-up
+- Evaluación de robustez y posibles jailbreaks
+
+**Elementos no Hechos (vuelven al Product Backlog):**
+-  No se ha realizado la tarea de el debate, ya que decidimos internamente no realizarla y hacer el resto. No vuelve al Product Backlog por ello
+
+**Incremento / entregables:** [[enlace](https://github.com/EthicsAI-UCM/companIA/tree/main/sprint2)]
+
+**Progreso hacia el Objetivo del Producto:** Estudio de riesgos y casos límites afinando el proyecto
+
+**Cambios en el Product Backlog:** Todas las tareas previstas para el sprint 2 han sido realizadas, y por ello movidas a Done
