@@ -49,3 +49,27 @@ Sí, se ha cumplido.
 **Progreso hacia el Objetivo del Producto:** Estudio de riesgos y casos límites afinando el proyecto
 
 **Cambios en el Product Backlog:** Todas las tareas previstas para el sprint 2 han sido realizadas, y por ello movidas a Done
+
+---
+
+## 3. Sprint Retrospective
+
+**Qué fue bien:**
+| Aspecto |
+|---|
+| Se trabajó desde el inicio del sprint |
+| Buena colaboración entre compañeros |
+
+**Problemas encontrados:**
+| Problema | ¿Cómo se resolvió (o no)? |
+|---|---|
+| Se vio la necesidad de revisar las tareas que estaban en In review | Se asignó a un compañero el rol de comprobar las tareas en In review: las revisa y las pasa a Done. Se añade a su rol actual, ya que puede desempeñar los dos |
+| Hacía falta una revisión del trabajo final antes de entregarlo | Se asignó este rol a otro compañero |
+
+**Mejoras para el próximo sprint:**
+| Mejora | Cómo lo vamos a solucionar | Prioridad |
+|---|---|---|
+| Que todo el proyecto siga una misma línea común | Revisar el trabajo de otros compañeros, no solo el propio | Alta |
+| Resolver dudas individuales e incertidumbres | Preguntarlas y debatirlas entre los integrantes del grupo en lugar de resolverlas cada uno por su cuenta | Media |
+
+---
