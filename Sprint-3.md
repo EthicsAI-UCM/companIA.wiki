@@ -31,26 +31,22 @@ Este sprint aplicamos lo que salió en la retrospectiva del Sprint 2:
 
 ---
 
+## 3. Sprint Retrospective
 
 **Qué fue bien:**
-
 | Aspecto |
 |---|
 | Los roles nuevos de la retrospectiva anterior (revisor de *In review* y revisor del trabajo final) se pusieron en marcha |
 
 **Problemas encontrados:**
-
 | Problema | ¿Cómo se resolvió (o no)? |
 |---|---|
-| Hubo algo de descoordinación cuando se movió la presentación y defensa del sprint anterior, y quedó menos tiempo para hacer las correcciones | Se reorganizaron las tareas pendientes y se priorizaron las correcciones más importantes para poder cerrar el entregable a tiempo. |
+| Hubo algo de descoordinación cuando se movió la presentación y defensa del sprint anterior, y quedó menos tiempo para hacer las correcciones | [Cómo se resolvió] |
 
 **Mejoras para el próximo sprint:**
-
 | Mejora | Cómo lo vamos a solucionar | Prioridad |
 |---|---|---|
-| Mejorar la coordinación ante cambios de fechas | Avisar al grupo en cuanto haya cambios en las fechas de presentación o entrega y reajustar el calendario de tareas para evitar que se acumule el trabajo al final. | Alta |
-| Revisar el estado de las tareas con más frecuencia | Comprobar periódicamente el tablero de GitHub Projects y avisar con antelación si alguna tarea se retrasa o necesita ayuda. | Media |
-| Dejar más tiempo para la revisión final | Intentar terminar las tareas principales antes de la fecha límite para disponer de tiempo suficiente para revisar y corregir el entregable completo. | Alta |
+| | | |
 
 ---
 
