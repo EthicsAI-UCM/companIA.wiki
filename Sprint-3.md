@@ -41,7 +41,7 @@ Este sprint aplicamos lo que salió en la retrospectiva del Sprint 2:
 **Problemas encontrados:**
 | Problema | ¿Cómo se resolvió (o no)? |
 |---|---|
-| Hubo algo de descoordinación cuando se movió la presentación y defensa del sprint anterior, y quedó menos tiempo para hacer las correcciones | [Cómo se resolvió] |
+| Hubo algo de descoordinación cuando se movió la presentación y defensa del sprint anterior, y quedó menos tiempo para hacer las correcciones | Le dedicamos más horas en el tiempo que quedaba entre la presentación y la entrega final, para que dieran tiempo las correcciones |
 
 **Mejoras para el próximo sprint:**
 | Mejora | Cómo lo vamos a solucionar | Prioridad |
@@ -49,4 +49,3 @@ Este sprint aplicamos lo que salió en la retrospectiva del Sprint 2:
 | | | |
 
 ---
-
