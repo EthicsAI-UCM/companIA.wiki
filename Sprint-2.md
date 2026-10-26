@@ -32,24 +32,23 @@ Igual que en el Sprint 1, cada elemento es un issue en el tablero de GitHub Proj
 Sí, se ha cumplido.
 
 **Elementos Hechos:**
-- Se ha realizado un estudio en profundidad del impacto social que tendría CompanIA
-- Creación de una tabla de riesgos clasificados por gravedad, acciones de prevención...
-- Estudio de los posibles sesgos, sus fuentes y métricas y medidas para conseguir equidad
-- Estudio de usuarios y relaciones de poder
-- Estudio de colectivos desfavorecidos o vulnerables y el impacto de nuestro producto
-- Estudio de Plausibilidad, zonas frágiles del proyecto
-- Análisis de líneas rojas y descripción de comportamiento en casos de emergencia
-- Diseño de un sistema de reclamaciones y quejas
-- Blindaje y mejoras respecto entregas anteriores
+- Estudio a profundidad sobre los desafíos éticos de la IA
+- Explicabilidad en capas del sistema
+- Análisis de riesgos a gran escala
+- Postura macro sobre la IA
+- Límites de personalización y neutralidad
+- Blindaje y correciones tras el debate
+- Mock-up
+- Evaluación de robustez y posibles jailbreaks
 
 **Elementos no Hechos (vuelven al Product Backlog):**
--  Todo ha sido realizado
+-  No se ha realizado la tarea de el debate, ya que decidimos internamente no realizarla y hacer el resto. No vuelve al Product Backlog por ello
 
-**Incremento / entregables:** [[enlace](https://github.com/EthicsAI-UCM/companIA/tree/main/sprint3)]
+**Incremento / entregables:** [[enlace](https://github.com/EthicsAI-UCM/companIA/tree/main/sprint2)]
 
-**Progreso hacia el Objetivo del Producto:** Estudio del impacto social de el producto y concienciación de sesgos y posibles problemas
+**Progreso hacia el Objetivo del Producto:** Estudio de riesgos y casos límites afinando el proyecto
 
-**Cambios en el Product Backlog:** Todas las tareas previstas para el sprint 3 han sido realizadas, y por ello movidas a Done
+**Cambios en el Product Backlog:** Todas las tareas previstas para el sprint 2 han sido realizadas, y por ello movidas a Done
 
 ---
 
