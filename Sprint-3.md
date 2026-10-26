@@ -57,7 +57,7 @@ Sí, se ha cumplido.
 
 **Cambios en el Product Backlog:** Todas las tareas previstas para el sprint 3 han sido realizadas, y por ello movidas a Done
 
---
+---
 
 ## 3. Sprint Retrospective
 
