@@ -26,3 +26,24 @@ Como en los sprints anteriores, cada elemento es un issue en el tablero de GitHu
 En este sprint varias tareas dependen unas de otras, así que la comunicación entre nosotros será imprescindible.
 
 ---
+
+## 3. Sprint Retrospective
+
+**Qué fue bien:**
+| Aspecto |
+|---|
+| Se terminaron las 8 tareas del sprint y se entregó a tiempo |
+| El anexo de licencias se acabó pronto y sirvió de base para las tareas que dependían de él |
+| Seguimos con los dos roles de revisión (tareas en *In review* y trabajo final) |
+
+**Problemas encontrados:**
+| Problema | ¿Cómo se resolvió (o no)? |
+|---|---|
+| Había muchas dependencias entre las tareas | Tuvimos que comunicarnos más entre nosotros |
+
+**Mejoras para el próximo sprint:**
+| Mejora | Cómo lo vamos a solucionar | Prioridad |
+|---|---|---|
+| Mejorar la comunicación | Cuando una tarea afecte a otra, avisarlo por el grupo | Media |
+
+---
